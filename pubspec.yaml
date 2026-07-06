@@ -1,0 +1,62 @@
+name: ticketing2
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icon iOS style
+  cupertino_icons: ^1.0.8
+
+  # Fonts for soft UI design
+  google_fonts: ^6.2.1
+
+  # Micro-Interactions & Glassmorphism Animation Libraries
+  flutter_animate: ^4.5.2
+  lottie: ^3.1.2
+  shimmer: ^3.0.0
+  animations: ^2.0.11
+  # Supabase - backend, auth, database, storage, realtime
+  supabase_flutter: ^2.5.6
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Upload gambar/file dari galeri atau kamera (FR-005 poin 2)
+  image_picker: ^1.1.2
+
+  # Chart buat Dashboard Statistik (FR-009)
+  fl_chart: ^0.68.0
+
+  # Format tanggal (buat riwayat, created_at, dll)
+  intl: ^0.19.0
+
+  # Local notification (buat BR-003, notif pas app kebuka)
+  flutter_local_notifications: ^17.2.3
+  google_sign_in: ^7.2.0
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icon/
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
